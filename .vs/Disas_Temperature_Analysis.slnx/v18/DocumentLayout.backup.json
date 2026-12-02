@@ -3,7 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\mar14\\OneDrive - H\u00F6gskolan Dalarna\\H\u00F6gskolan dalarna Year 1\\OOP C#\\Disas Temperature Analysis (LAB 2)\\Disas_Temperature_Analysis\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6F197C2F-A7EA-4427-A59E-FD99B57DD1B9}|Disas_Temperature_Analysis\\Disas_Temperature_Analysis.csproj|c:\\users\\mar14\\onedrive - h\u00F6gskolan dalarna\\h\u00F6gskolan dalarna year 1\\oop c#\\disas temperature analysis (lab 2)\\disas_temperature_analysis\\disas_temperature_analysis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6F197C2F-A7EA-4427-A59E-FD99B57DD1B9}|Disas_Temperature_Analysis\\Disas_Temperature_Analysis.csproj|c:\\users\\mar14\\onedrive - h\u00F6gskolan dalarna\\h\u00F6gskolan dalarna year 1\\oop c#\\disas temperature analysis (lab 2)\\disas_temperature_analysis\\disas_temperature_analysis\\analyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F197C2F-A7EA-4427-A59E-FD99B57DD1B9}|Disas_Temperature_Analysis\\Disas_Temperature_Analysis.csproj|solutionrelative:disas_temperature_analysis\\analyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F197C2F-A7EA-4427-A59E-FD99B57DD1B9}|Disas_Temperature_Analysis\\Disas_Temperature_Analysis.csproj|C:\\Users\\mar14\\OneDrive - H\u00F6gskolan Dalarna\\H\u00F6gskolan dalarna Year 1\\OOP C#\\Disas Temperature Analysis (LAB 2)\\Disas_Temperature_Analysis\\disas_temperature_analysis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F197C2F-A7EA-4427-A59E-FD99B57DD1B9}|Disas_Temperature_Analysis\\Disas_Temperature_Analysis.csproj|solutionrelative:disas_temperature_analysis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -19,15 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Analyzer.cs",
+              "DocumentMoniker": "C:\\Users\\mar14\\OneDrive - H\u00F6gskolan Dalarna\\H\u00F6gskolan dalarna Year 1\\OOP C#\\Disas Temperature Analysis (LAB 2)\\Disas_Temperature_Analysis\\Disas_Temperature_Analysis\\Analyzer.cs",
+              "RelativeDocumentMoniker": "Disas_Temperature_Analysis\\Analyzer.cs",
+              "ToolTip": "C:\\Users\\mar14\\OneDrive - H\u00F6gskolan Dalarna\\H\u00F6gskolan dalarna Year 1\\OOP C#\\Disas Temperature Analysis (LAB 2)\\Disas_Temperature_Analysis\\Disas_Temperature_Analysis\\Analyzer.cs",
+              "RelativeToolTip": "Disas_Temperature_Analysis\\Analyzer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:50:51.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\mar14\\OneDrive - H\u00F6gskolan Dalarna\\H\u00F6gskolan dalarna Year 1\\OOP C#\\Disas Temperature Analysis (LAB 2)\\Disas_Temperature_Analysis\\Disas_Temperature_Analysis\\Program.cs",
               "RelativeDocumentMoniker": "Disas_Temperature_Analysis\\Program.cs",
               "ToolTip": "C:\\Users\\mar14\\OneDrive - H\u00F6gskolan Dalarna\\H\u00F6gskolan dalarna Year 1\\OOP C#\\Disas Temperature Analysis (LAB 2)\\Disas_Temperature_Analysis\\Disas_Temperature_Analysis\\Program.cs",
               "RelativeToolTip": "Disas_Temperature_Analysis\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T09:47:44.205Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T09:47:44.205Z"
             }
           ]
         }
